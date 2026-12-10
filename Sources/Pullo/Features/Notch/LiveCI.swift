@@ -3,6 +3,7 @@ import Foundation
 struct LiveCI: Equatable {
     static let maxNameLength = 14
     static let dropHeight: CGFloat = 24
+    static let wingPadding: CGFloat = 10
 
     let id: String
     let name: String
@@ -45,7 +46,7 @@ struct LiveCI: Equatable {
         let leading = 14 + (showsNumberBeside ? 4 + Self.width(of: name) : 0)
         var trailing = trailingText.map(Self.width(of:)) ?? 0
         if let othersText { trailing += 4 + Self.width(of: othersText) + 8 }
-        return max(46, max(leading, trailing) + 20)
+        return max(46, max(leading, trailing) + Self.wingPadding * 2)
     }
 
     var belowWidth: CGFloat {

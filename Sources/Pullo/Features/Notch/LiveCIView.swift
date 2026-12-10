@@ -10,10 +10,12 @@ struct LiveCIView: View {
             case .beside:
                 HStack(spacing: 0) {
                     leading
-                        .frame(maxWidth: .infinity)
+                        .padding(.leading, LiveCI.wingPadding)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     Color.clear.frame(width: notchWidth)
                     counter
-                        .frame(maxWidth: .infinity)
+                        .padding(.trailing, LiveCI.wingPadding)
+                        .frame(maxWidth: .infinity, alignment: .trailing)
                 }
             case .below:
                 HStack(spacing: 5) {

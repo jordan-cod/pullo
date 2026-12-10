@@ -4,6 +4,9 @@ All notable changes to Pullo are listed here, newest first. The format follows [
 
 ## [Unreleased]
 
+### Fixed
+- When CI progress shows beside the notch, the progress ring sits at the outer edge instead of floating in the middle of the empty space next to a long workflow name.
+
 ## [0.12.2] - 2026-11-23
 
 ### Fixed
